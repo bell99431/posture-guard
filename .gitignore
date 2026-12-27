@@ -1,0 +1,17 @@
+# Local environment & build artifacts
+.venv/
+__pycache__/
+*.py[cod]
+models/
+PostureGuard.app/
+*.log
+
+# Runtime control / diagnostics
+control.txt
+debug_metrics.txt
+
+# Local code-signing material (never commit private keys)
+local-sign.*
+*.p12
+*.key
+*.crt

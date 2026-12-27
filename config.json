@@ -1,0 +1,27 @@
+{
+  "language": "zh",
+  "position": "bottom",
+  "banner_height": 30,
+  "bottom_offset": 8,
+  "top_offset": 46,
+  "font_size": 14,
+  "hide_when_ok": true,
+  "text_color": "black",
+  "capsule_style": "light",
+  "invert_direction": true,
+  "posture": {
+    "lateral_threshold": 0.10,
+    "tilt_threshold_deg": 4.0,
+    "head_shift_threshold": 0.06,
+    "head_roll_threshold_deg": 3.0,
+    "head_drop_threshold": 0.16,
+    "confirm_sec": 0.45,
+    "release_sec": 0.9,
+    "switch_sec": 0.8,
+    "ema_alpha": 0.28,
+    "median_window": 3
+  },
+  "target_width": 640,
+  "fps": 10,
+  "gamma_power": 0.55
+}
